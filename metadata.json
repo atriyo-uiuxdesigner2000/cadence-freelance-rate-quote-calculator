@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Freelance Rate & Quote Calculator",
+  "description": "A clean, ad-free client-side freelance hourly rate and fixed-project quote calculator with USD/INR localization, Section 44ADA, GST, and cross-border fee support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
